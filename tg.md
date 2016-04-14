@@ -1,4 +1,4 @@
-# tg
+## Installation instructions for [tg](https://github.com/vacaboja/tg)
 
 ### Install [homebrew](https://brew.sh)
 First install homebrew.
