@@ -10,7 +10,7 @@ After doing this, always run `brew doctor` and listen to what is says. Likely yo
 xcode-select --install
 ```
 
-### Install gcc.
+### Install gcc
 This is required to be able to build `fftw` with OpenMP support.
 ```
 brew install gcc --without-multilib
