@@ -15,6 +15,7 @@ This is required to be able to build `fftw` with OpenMP support.
 ```
 brew install gcc --without-multilib
 ```
+This might take a long time. Be patient.
 
 ### Install tg
 This is a head only formula so we need.
